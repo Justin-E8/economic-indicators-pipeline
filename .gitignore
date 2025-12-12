@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+data/raw/
