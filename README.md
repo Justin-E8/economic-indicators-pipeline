@@ -33,3 +33,9 @@ The following conditions must be met for the data to be considered valid:
 - Labour market rates must be between 0 and 100
 - CPI values must be greater than zero
 - Population must be greater than zero
+
+## Data Sources
+
+- Labour Force Survey (monthly, provincial): StatCan Table 14-10-0287-03
+- CPI (monthly, provincial): StatCan Table 18-10-0004-01 (compute YoY internally)
+- Population (quarterly, provincial): StatCan Table 17-10-0009-01 (convert to monthly via carry-forward within quarter)
